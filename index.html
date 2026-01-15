@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NEON DEFENDER OMEGA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="game-wrapper">
+        <canvas id="game-canvas"></canvas>
+        
+        <div id="ui-layer">
+            <div class="top-bar">
+                <div class="stat-box">ABATES: <span id="score-val">0</span></div>
+                <div class="stat-box" style="color:#ff007a">❤ <span id="lives-val">3</span></div>
+                <div class="stat-box">MOEDAS: <span id="credits-val">0</span></div>
+            </div>
+        </div>
+
+        <div id="controls-layer">
+            <div class="d-pad">
+                <div id="btn-up" class="d-btn">▲</div>
+                <div id="btn-left" class="d-btn">◀</div>
+                <div id="btn-right" class="d-btn">▶</div>
+                <div id="btn-down" class="d-btn">▼</div>
+            </div>
+            <div class="action-pad">
+                <div id="btn-shoot" class="act-btn fire">●</div>
+            </div>
+        </div>
+
+        <div id="menu-screen" class="screen">
+            <h1>NEON DEFENDER</h1>
+            <button id="start-btn" class="menu-btn">INICIAR JOGO</button>
+        </div>
+
+        <div id="game-over-screen" class="screen hidden">
+            <h1 style="color:red">SISTEMA CRÍTICO</h1>
+            <p>VOCÊ FOI DERROTADO!</p>
+            <button id="restart-btn" class="menu-btn">REINICIAR</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+    <script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
